@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueSweep — Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; color: #1b1f24; background: #fff; }
+  h1 { font-size: 1.8rem; margin-bottom: 0; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #57606a; margin-top: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { border: 1px solid #d0d7de; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f6f8fa; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6edf3; background: #0d1117; }
+    .meta { color: #8b949e; }
+    th { background: #161b22; }
+    th, td { border-color: #30363d; }
+    a { color: #58a6ff; }
+  }
+</style>
+</head>
+<body>
+<h1>TrueSweep Privacy Policy</h1>
+<p class="meta">Effective date: December 6, 2026 · App: TrueSweep (app.truesweep) · Developer: Sanatan Studio</p>
+
+<p>TrueSweep helps travelers check a room for hidden cameras and Bluetooth trackers. The app has no accounts and no own server. Your sweep results, places and coordinates stay on your device. This policy explains the few cases when data leaves the device, and why.</p>
+
+<h2>1. Data that stays on your device</h2>
+<ul>
+  <li>Sweep results: devices found on the Wi-Fi network, nearby Wi-Fi access points and Bluetooth devices, lens glare findings, the risk verdict.</li>
+  <li>Sweep history, places you saved and their coordinates and addresses.</li>
+  <li>Settings, such as theme, language and your choice about usage statistics.</li>
+</ul>
+<p>Camera frames used for lens detection are analyzed on the device in real time. They are never saved or sent anywhere. You can delete all of this data by deleting sweeps in the app or by uninstalling it.</p>
+
+<h2>2. Data that leaves your device</h2>
+<table>
+  <tr><th>What</th><th>When</th><th>Who receives it</th><th>Why</th></tr>
+  <tr>
+    <td>Crash reports: stack trace, app state at the time of the crash, phone model and Android version, a random installation ID, warning-level log lines with network addresses removed, session start time and network type</td>
+    <td>When the app crashes or hits an error</td>
+    <td>Google (Firebase Crashlytics), as our service provider</td>
+    <td>To find and fix bugs</td>
+  </tr>
+  <tr>
+    <td>Usage statistics: which sweep steps ran or were skipped, the overall risk level, which detection rules fired, step durations, when the TrueSweep Pro screen was opened and a purchase made (without price or order number). Google Analytics adds a random installation ID, event time, country derived from your IP address, app and Android versions and phone model</td>
+    <td><strong>Only if you turn on “Statistics”</strong> (off by default, in onboarding or Settings)</td>
+    <td>Google (Google Analytics for Firebase), as our service provider</td>
+    <td>To understand which checks work and improve detection</td>
+  </tr>
+  <tr>
+    <td>Problem reports: the kind of problem, your optional comment and an anonymized summary of the sweep findings (open ports, detection methods, rule IDs; no IP or MAC addresses, network names, exact time or location). You see the full report before sending</td>
+    <td><strong>Only when you tap “Report a problem” and send it</strong></td>
+    <td>Google (Cloud Firestore), as our service provider; or the app you choose in the share sheet</td>
+    <td>To fix false alarms and missed cameras</td>
+  </tr>
+  <tr>
+    <td>Device location</td>
+    <td>Only when you tap “Detect” to name the place of a sweep</td>
+    <td>The Android system geocoder (usually provided by Google)</td>
+    <td>To turn coordinates into an address. The result is stored only on your device</td>
+  </tr>
+  <tr>
+    <td>Map tile requests for the visible area</td>
+    <td>When you open the map in History</td>
+    <td>OpenFreeMap (map tile provider)</td>
+    <td>To display the map</td>
+  </tr>
+  <tr>
+    <td>Purchase status of TrueSweep Pro</td>
+    <td>When the app starts or you open the purchase screen</td>
+    <td>Google Play Billing</td>
+    <td>To unlock Pro. Payment is handled entirely by Google Play; the app never sees your payment details</td>
+  </tr>
+  <tr>
+    <td>Reports and diagnostic logs you share</td>
+    <td>Only when you share them</td>
+    <td>Whoever you choose in the share sheet</td>
+    <td>Your choice</td>
+  </tr>
+</table>
+<p>Google Play may show an in-app rating prompt. Your rating and review go directly to Google Play; the app does not receive them.</p>
+<p>Firebase servers see the IP address of the connection. All data is sent over encrypted connections (HTTPS).</p>
+
+<h2>3. What we never collect</h2>
+<p>The advertising ID, IP or MAC addresses of devices around you, Wi-Fi network names, raw device responses, Bluetooth device identifiers, your precise location, your places, photos or camera images. The app contains no ads, and we do not sell or share personal data with third parties. Google processes the data listed above only on our behalf.</p>
+
+<h2>4. Permissions</h2>
+<ul>
+  <li><strong>Location</strong> — Android requires it to return Wi-Fi scan results and, on Android 11 and lower, Bluetooth scan results. Used only while a sweep runs in the foreground.</li>
+  <li><strong>Local network, Wi-Fi state, Bluetooth</strong> — to find cameras on the network and trackers nearby.</li>
+  <li><strong>Camera and flash</strong> — to find lens glare and to use the infrared check. Frames are analyzed on the device only.</li>
+</ul>
+<p>Every permission is optional. If you deny one, the related check is marked “not checked”.</p>
+
+<h2>5. Retention and deletion</h2>
+<ul>
+  <li>Usage statistics are kept by Google Analytics for 2 months. Turning off “Statistics” stops collection and deletes the installation ID and unsent events on the device.</li>
+  <li>Crash reports are kept by Firebase Crashlytics for up to 90 days.</li>
+  <li>Problem reports are kept until they are no longer needed to improve detection. To have a report deleted, email us the approximate date you sent it.</li>
+</ul>
+
+<h2>6. Children</h2>
+<p>TrueSweep is intended for users aged 16 and over and is not directed at children.</p>
+
+<h2>7. Changes</h2>
+<p>We will update this page when the app's data practices change and revise the effective date above.</p>
+
+<h2>8. Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:alexeipannikov@gmail.com">alexeipannikov@gmail.com</a></p>
+</body>
+</html>
